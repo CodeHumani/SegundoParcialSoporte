@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Desktop\\examenSoporteMarti\\depositos\\projectos\\analisis_service\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{047751C9-4DAF-9D84-B4B4-736682A7364D}|respuestaAnalisis.dwproj|C:\\Users\\HP\\Desktop\\examenSoporteMarti\\depositos\\projectos\\analisis_service\\Og Deposito vista.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{047751C9-4DAF-9D84-B4B4-736682A7364D}|respuestaAnalisis.dwproj|solutionrelative:Og Deposito vista.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{047751C9-4DAF-9D84-B4B4-736682A7364D}|respuestaAnalisis.dwproj|C:\\Users\\HP\\Desktop\\examenSoporteMarti\\depositos\\projectos\\analisis_service\\Dim Tiempo.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{047751C9-4DAF-9D84-B4B4-736682A7364D}|respuestaAnalisis.dwproj|solutionrelative:Dim Tiempo.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{047751C9-4DAF-9D84-B4B4-736682A7364D}|respuestaAnalisis.dwproj|C:\\Users\\HP\\Desktop\\examenSoporteMarti\\depositos\\projectos\\analisis_service\\Dim Canal.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{047751C9-4DAF-9D84-B4B4-736682A7364D}|respuestaAnalisis.dwproj|solutionrelative:Dim Canal.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{047751C9-4DAF-9D84-B4B4-736682A7364D}|respuestaAnalisis.dwproj|C:\\Users\\HP\\Desktop\\examenSoporteMarti\\depositos\\projectos\\analisis_service\\Dim Sucursal 1.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{047751C9-4DAF-9D84-B4B4-736682A7364D}|respuestaAnalisis.dwproj|solutionrelative:Dim Sucursal 1.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{047751C9-4DAF-9D84-B4B4-736682A7364D}|respuestaAnalisis.dwproj|C:\\Users\\HP\\Desktop\\examenSoporteMarti\\depositos\\projectos\\analisis_service\\Dim Cliente 1.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{047751C9-4DAF-9D84-B4B4-736682A7364D}|respuestaAnalisis.dwproj|solutionrelative:Dim Cliente 1.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{047751C9-4DAF-9D84-B4B4-736682A7364D}|respuestaAnalisis.dwproj|C:\\Users\\HP\\Desktop\\examenSoporteMarti\\depositos\\projectos\\analisis_service\\Dim Sucursal.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{047751C9-4DAF-9D84-B4B4-736682A7364D}|respuestaAnalisis.dwproj|solutionrelative:Dim Sucursal.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{047751C9-4DAF-9D84-B4B4-736682A7364D}|respuestaAnalisis.dwproj|C:\\Users\\HP\\Desktop\\examenSoporteMarti\\depositos\\projectos\\analisis_service\\Dim Cliente.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{047751C9-4DAF-9D84-B4B4-736682A7364D}|respuestaAnalisis.dwproj|solutionrelative:Dim Cliente.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dim Tiempo.dim [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\examenSoporteMarti\\depositos\\projectos\\analisis_service\\Dim Tiempo.dim",
+              "RelativeDocumentMoniker": "Dim Tiempo.dim",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\examenSoporteMarti\\depositos\\projectos\\analisis_service\\Dim Tiempo.dim [Dise\u00F1o]",
+              "RelativeToolTip": "Dim Tiempo.dim [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-01T14:04:40.325Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dim Sucursal 1.dim [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\examenSoporteMarti\\depositos\\projectos\\analisis_service\\Dim Sucursal 1.dim",
+              "RelativeDocumentMoniker": "Dim Sucursal 1.dim",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\examenSoporteMarti\\depositos\\projectos\\analisis_service\\Dim Sucursal 1.dim [Dise\u00F1o]",
+              "RelativeToolTip": "Dim Sucursal 1.dim [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-01T14:04:21.944Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dim Cliente 1.dim [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\examenSoporteMarti\\depositos\\projectos\\analisis_service\\Dim Cliente 1.dim",
+              "RelativeDocumentMoniker": "Dim Cliente 1.dim",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\examenSoporteMarti\\depositos\\projectos\\analisis_service\\Dim Cliente 1.dim [Dise\u00F1o]",
+              "RelativeToolTip": "Dim Cliente 1.dim [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-01T14:04:09.832Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Og Deposito vista.cube [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\examenSoporteMarti\\depositos\\projectos\\analisis_service\\Og Deposito vista.cube",
+              "RelativeDocumentMoniker": "Og Deposito vista.cube",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\examenSoporteMarti\\depositos\\projectos\\analisis_service\\Og Deposito vista.cube [Dise\u00F1o]",
+              "RelativeToolTip": "Og Deposito vista.cube [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-01T14:01:22.981Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dim Canal.dim [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\examenSoporteMarti\\depositos\\projectos\\analisis_service\\Dim Canal.dim",
+              "RelativeDocumentMoniker": "Dim Canal.dim",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\examenSoporte\\examen2Depositos\\project_results\\analisis_service\\Dim Canal.dim [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\..\\examenSoporte\\examen2Depositos\\project_results\\analisis_service\\Dim Canal.dim [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-30T17:35:19.158Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dim Sucursal.dim [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\examenSoporteMarti\\depositos\\projectos\\analisis_service\\Dim Sucursal.dim",
+              "RelativeDocumentMoniker": "Dim Sucursal.dim",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\examenSoporte\\examen2Depositos\\project_results\\analisis_service\\Dim Sucursal.dim [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\..\\examenSoporte\\examen2Depositos\\project_results\\analisis_service\\Dim Sucursal.dim [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-30T17:35:07.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Dim Cliente.dim [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\examenSoporteMarti\\depositos\\projectos\\analisis_service\\Dim Cliente.dim",
+              "RelativeDocumentMoniker": "Dim Cliente.dim",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\examenSoporte\\examen2Depositos\\project_results\\analisis_service\\Dim Cliente.dim [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\..\\examenSoporte\\examen2Depositos\\project_results\\analisis_service\\Dim Cliente.dim [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-30T17:34:36.165Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

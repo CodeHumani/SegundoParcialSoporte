@@ -1,0 +1,37 @@
+<AnalysisServicesUserConfiguration xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0">
+  <Configurations>
+    <Configuration>
+      <Name>Development</Name>
+      <Options>
+        <UserIDs>
+          <ConfigurationSetting>
+            <Id>Prueba Destino conexion</Id>
+            <Name>Prueba Destino conexion</Name>
+            <Value xsi:type="xsd:string">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAc6+BwdV450mR3///1DV7iAAAAAAwAAAAUAByAHUAZQBiAGEAIABEAGUAcwB0AGkAbgBvACAAYwBvAG4AZQB4AGkAbwBuAAAAEGYAAAABAAAgAAAAjqKeRfbipMCbkB9F3jUWsOCnkygg1TNUmZFLt7iojuwAAAAADoAAAAACAAAgAAAAyrHeQZ3jGBvgwa1Q2kwbdo/T128L5fDJesq6xHVRD8AQAAAA83jFzySHDi+rqXHUnDmvykAAAAAlTLHuBD49Yo7ZQ/7fQZWknCoeRZrMxY2rOvxeZIzh9eRatqx64QGMuCrn1xswvMvqDYPmlN4yMS3e2W3PfBVt</Value>
+          </ConfigurationSetting>
+          <ConfigurationSetting>
+            <Id>Examen2Conexion</Id>
+            <Name>Examen2Conexion</Name>
+            <Value xsi:type="xsd:string">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAc6+BwdV450mR3///1DV7iAAAAAAgAAAARQB4AGEAbQBlAG4AMgBDAG8AbgBlAHgAaQBvAG4AAAAQZgAAAAEAACAAAACJsRDVnG4GIpEiAH9kFoqLf15cBYW4s3WFlxXMwoSBrgAAAAAOgAAAAAIAACAAAAAypPMJ4HjIvEvqp8Xww5+mHSEbGVKoaxZghk3HP19QQhAAAABR79khtDbldOgz+mIZ+LceQAAAAJQhB5l7+S1ix1X+SIo6tRBTeYNX6MRkb3tMxJs8LRkTgIrLWcOyYpc/LANG5S/0QtLL3h1sR2xGN6OmJK23kTY=</Value>
+          </ConfigurationSetting>
+          <ConfigurationSetting>
+            <Id>OgDeposito</Id>
+            <Name>OgDeposito</Name>
+            <Value xsi:type="xsd:string">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAc6+BwdV450mR3///1DV7iAAAAAAWAAAATwBnAEQAZQBwAG8AcwBpAHQAbwAAABBmAAAAAQAAIAAAAJLx8DgIPL7xV3QfU8J8oxmsF1W1RqF7f56zZMIICmRrAAAAAA6AAAAAAgAAIAAAAAXs0RVtISfEEa6Tnrlf+P8UdSE7yCyqY5Cb+Jz6hEVdEAAAAJJzl3s4t1Czb/qvw7/VgWRAAAAAe2liBmDIWcU94EKfx5lZY0CbLnjl9GgoBESXWEYadYNMfky0sN9x1gYyp5iAZUAty2ffuHudypKH6WOJPvPoZA==</Value>
+          </ConfigurationSetting>
+          <ConfigurationSetting>
+            <Id>Og Deposito</Id>
+            <Name>Og Deposito</Name>
+            <Value xsi:type="xsd:string">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAc6+BwdV450mR3///1DV7iAAAAAAYAAAATwBnACAARABlAHAAbwBzAGkAdABvAAAAEGYAAAABAAAgAAAA/ZOZglK/aMSMLYxVtmBf5n8jTGmI6Im040sgnbO2TgAAAAAADoAAAAACAAAgAAAAGVy+FKQjljcxs0Oas9XnrsjDSptzTg9+TALSmK3TfBkQAAAAlvmvhSzWZL84LsaysqxI+kAAAAAclX7dHgN+KicnUuHItSgObkGFbvaca3uViMCQDMqkLKoxtLbqGpWYaou9wbTO7NiGdygyQ4J32VJUSsxQiU1a</Value>
+          </ConfigurationSetting>
+        </UserIDs>
+        <TargetServer>localhost</TargetServer>
+        <TargetDatabase>respuestaAnalisis</TargetDatabase>
+        <StartObject>
+          <ObjectId></ObjectId>
+          <ObjectType>Current</ObjectType>
+        </StartObject>
+      </Options>
+    </Configuration>
+  </Configurations>
+</AnalysisServicesUserConfiguration>
